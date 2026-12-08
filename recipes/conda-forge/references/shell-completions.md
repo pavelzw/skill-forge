@@ -83,7 +83,7 @@ If adding completions to an existing feedstock that uses cross-compilation, you 
 
 1. Remove `osx_arm64: osx_64` from `build_platform` (if present)
 2. Update `provider: osx_arm64: default`
-3. Run `pixi exec conda-smithy rerender --commit=auto` to regenerate CI configuration
+3. Run `pixi exec --force-reinstall conda-smithy rerender --commit=auto` to regenerate CI configuration
 
 ## When NOT to Add Completions
 

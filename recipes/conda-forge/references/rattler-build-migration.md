@@ -62,7 +62,7 @@ Use this when feedrattler fails or produces an incorrect conversion.
 4. Add `conda_build_tool: rattler-build` and `conda_install_tool: pixi` to `conda-forge.yaml`
 5. Delete the old `meta.yaml`
 6. Commit those changes
-7. Rerender: `pixi exec conda-smithy rerender --commit=all`
+7. Rerender: `pixi exec --force-reinstall conda-smithy rerender --commit=all`
 8. Lint the recipe: `pixi exec conda-smithy lint --feedstock-dir . recipe/`
 9. Test locally: `pixi exec rattler-build build --recipe recipe --variant-config .ci_support/<VARIANT>.yaml` (depends on your system)
 10. Submit a draft PR from your fork and check the CI.
