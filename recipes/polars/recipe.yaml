@@ -2,10 +2,10 @@ context:
   skill: polars
 package:
   name: agent-skill-${{ skill }}
-  version: "0.0.8"
+  version: "0.0.9"
 source:
   git: https://github.com/k-dense-ai/claude-scientific-skills
-  rev: 575404d3c23ca9163b9bd4a7512d127522ccdc0d
+  rev: 06ce43d059369d7e1d7c3dad9f9df57c120f9368
   patches:
     - fix-skill.patch
 build:
