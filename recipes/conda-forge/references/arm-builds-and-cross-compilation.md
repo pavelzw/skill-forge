@@ -15,7 +15,7 @@ build_platform:
 
 Then rerender:
 ```bash
-pixi exec conda-smithy rerender --commit=all
+pixi exec --force-reinstall conda-smithy rerender --commit=all
 ```
 
 This generates new CI variant configs in `.ci_support/` for the additional platforms. These are native builds, not cross-compilation: `osx_arm64` currently defaults to Azure, while `linux_aarch64` and `win_arm64` currently default to GitHub Actions.
