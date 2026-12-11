@@ -3,7 +3,7 @@ context:
 
 package:
   name: agent-skill-${{ skill }}
-  version: "0.0.25"
+  version: "0.0.26"
 
 source:
   url: https://raw.githubusercontent.com/conda-forge/conda-forge.github.io/refs/heads/main/LICENSE
@@ -14,8 +14,8 @@ build:
   noarch: generic
   script:
     - mkdir -p $PREFIX/share/agent-skills/${{ skill }}
-    - cp $RECIPE_DIR/SKILL.md $PREFIX/share/agent-skills/${{ skill }}/SKILL.md
-    - cp -R $RECIPE_DIR/references $PREFIX/share/agent-skills/${{ skill }}/
+    - cp $RECIPE_DIR/skills/${{ skill }}/SKILL.md $PREFIX/share/agent-skills/${{ skill }}/SKILL.md
+    - cp -R $RECIPE_DIR/skills/${{ skill }}/references $PREFIX/share/agent-skills/${{ skill }}/
 
 tests:
   - package_contents:

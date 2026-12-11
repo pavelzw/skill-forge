@@ -3,7 +3,7 @@ context:
 
 package:
   name: agent-skill-${{ skill }}
-  version: "0.0.3"
+  version: "0.0.4"
 
 source:
   url: https://raw.githubusercontent.com/sqlalchemy/sqlalchemy/refs/heads/main/LICENSE
@@ -14,7 +14,7 @@ build:
   noarch: generic
   script:
     - mkdir -p $PREFIX/share/agent-skills/${{ skill }}
-    - cp $RECIPE_DIR/SKILL.md $PREFIX/share/agent-skills/${{ skill }}/SKILL.md
+    - cp $RECIPE_DIR/skills/${{ skill }}/SKILL.md $PREFIX/share/agent-skills/${{ skill }}/SKILL.md
 
 requirements:
   run_constraints:
